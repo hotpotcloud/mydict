@@ -5,7 +5,7 @@ use tauri::State;
 
 pub struct AppDb(pub Mutex<Connection>);
 
-#[derive(Debug, Serialize, Deserialize)]
+#[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct Word {
     pub id: i64,
     pub word: String,

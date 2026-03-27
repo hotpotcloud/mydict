@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/resources/*.db
+*.log
+err.txt
+stderr.txt
+stdout.txt
+.DS_Store
+Thumbs.db
